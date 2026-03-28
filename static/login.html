@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Gerador de Placas</title>
+    <!-- Usando as mesmas fontes premium -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #e5e5e5;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+        }
+        .login-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            width: 100%;
+            max-width: 400px;
+            border: 3px solid #000;
+        }
+        .login-header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #ccc;
+            padding-bottom: 20px;
+        }
+        .login-header h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 900;
+            margin: 0;
+            font-size: 26px;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            color: #000;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            color: #333;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+            transition: border-color 0.2s;
+            font-family: 'Inter', sans-serif;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #000;
+            border-width: 2px;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 800;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-family: 'Poppins', sans-serif;
+            transition: background 0.2s;
+            margin-top: 10px;
+        }
+        .login-btn:hover {
+            background: #222;
+        }
+        .error-msg {
+            color: #d32f2f;
+            font-size: 14px;
+            margin-top: 15px;
+            text-align: center;
+            display: none;
+            font-weight: 700;
+            background: #ffebee;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ffcdd2;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <div class="login-header">
+            <h1>Acesso Restrito</h1>
+            <p style="color: #666; font-weight: 500; margin-top: 5px; font-size: 14px;">Gerador de Placas Promocionais</p>
+        </div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Usuário ou E-mail</label>
+                <input type="text" id="email" placeholder="Digite seu acesso..." required>
+            </div>
+            <div class="form-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="login-btn" id="submitBtn">Entrar no Sistema</button>
+            <div id="errorMsg" class="error-msg"></div>
+        </form>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>
